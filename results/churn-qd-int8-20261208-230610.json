@@ -1,0 +1,191 @@
+{
+  "engine": "qd-int8",
+  "params": {
+    "ef": "64"
+  },
+  "load": {
+    "n": 76801,
+    "qps": 1280.0,
+    "mean_ms": 5.77,
+    "p50_ms": 5.01,
+    "p95_ms": 9.73,
+    "p99_ms": 18.41,
+    "p99_ms_exact": 18.4128,
+    "conc": 8,
+    "errors": 8,
+    "error_sample": [
+      "client ready after the measurement window started",
+      "client ready after the measurement window started",
+      "client ready after the measurement window started"
+    ],
+    "littles_L": 7.39,
+    "server_cores": 2.6,
+    "throttled_pct": 0.0
+  },
+  "writes": {
+    "inserted": 2995,
+    "customers_erased": 239,
+    "rows_erased": 656,
+    "target_inserts": 3000,
+    "target_erasures": 240,
+    "insert_lag": {
+      "p50_s": 0.057,
+      "p99_s": 4.419,
+      "max_s": 5.018,
+      "p99_s_exact": 4.418801399999999
+    },
+    "erasure_lag": {
+      "p50_s": 0.066,
+      "p99_s": 4.201,
+      "max_s": 4.796,
+      "p99_s_exact": 4.201205300000001
+    }
+  },
+  "ghost_hits": 0,
+  "recall_after_churn": 0.9532,
+  "recall_after_churn_exact": 0.9532,
+  "stats_before": {
+    "disk_mb": 402.0,
+    "live_rows": 95000,
+    "indexed": 95000,
+    "segments": 2,
+    "status": "green",
+    "mem_mb": 138.9
+  },
+  "stats_after": {
+    "disk_mb": 422.0,
+    "live_rows": 97339,
+    "indexed": 95000,
+    "segments": 2,
+    "status": "green",
+    "mem_mb": 150.0
+  },
+  "timeline_p99": [
+    {
+      "t_s": 0.0,
+      "n": 273,
+      "qps": 54.6,
+      "mean_ms": 13.91,
+      "p50_ms": 7.42,
+      "p95_ms": 16.43,
+      "p99_ms": 292.14
+    },
+    {
+      "t_s": 5.0,
+      "n": 8438,
+      "qps": 1687.6,
+      "mean_ms": 4.74,
+      "p50_ms": 4.13,
+      "p95_ms": 8.05,
+      "p99_ms": 15.0
+    },
+    {
+      "t_s": 10.0,
+      "n": 8530,
+      "qps": 1706.0,
+      "mean_ms": 4.68,
+      "p50_ms": 4.24,
+      "p95_ms": 7.46,
+      "p99_ms": 11.65
+    },
+    {
+      "t_s": 15.0,
+      "n": 8175,
+      "qps": 1635.0,
+      "mean_ms": 4.9,
+      "p50_ms": 4.35,
+      "p95_ms": 8.15,
+      "p99_ms": 13.97
+    },
+    {
+      "t_s": 20.0,
+      "n": 5597,
+      "qps": 1119.4,
+      "mean_ms": 7.15,
+      "p50_ms": 4.64,
+      "p95_ms": 24.12,
+      "p99_ms": 49.17
+    },
+    {
+      "t_s": 25.0,
+      "n": 6144,
+      "qps": 1228.8,
+      "mean_ms": 6.49,
+      "p50_ms": 5.61,
+      "p95_ms": 11.46,
+      "p99_ms": 18.7
+    },
+    {
+      "t_s": 30.0,
+      "n": 5708,
+      "qps": 1141.6,
+      "mean_ms": 7.0,
+      "p50_ms": 5.73,
+      "p95_ms": 14.25,
+      "p99_ms": 22.63
+    },
+    {
+      "t_s": 35.0,
+      "n": 6129,
+      "qps": 1225.8,
+      "mean_ms": 6.51,
+      "p50_ms": 5.55,
+      "p95_ms": 12.53,
+      "p99_ms": 20.42
+    },
+    {
+      "t_s": 40.0,
+      "n": 7271,
+      "qps": 1454.2,
+      "mean_ms": 5.49,
+      "p50_ms": 5.17,
+      "p95_ms": 8.08,
+      "p99_ms": 10.39
+    },
+    {
+      "t_s": 45.0,
+      "n": 7187,
+      "qps": 1437.4,
+      "mean_ms": 5.56,
+      "p50_ms": 5.24,
+      "p95_ms": 8.25,
+      "p99_ms": 10.19
+    },
+    {
+      "t_s": 50.0,
+      "n": 6803,
+      "qps": 1360.6,
+      "mean_ms": 5.87,
+      "p50_ms": 5.45,
+      "p95_ms": 8.47,
+      "p99_ms": 10.71
+    },
+    {
+      "t_s": 55.0,
+      "n": 6546,
+      "qps": 1309.2,
+      "mean_ms": 6.12,
+      "p50_ms": 5.66,
+      "p95_ms": 9.1,
+      "p99_ms": 12.74
+    }
+  ],
+  "build": {},
+  "maintenance": {
+    "maintenance": "optimizer (auto vacuum/merge)",
+    "maintenance_s": 0.27
+  },
+  "stats_after_maintenance": {
+    "disk_mb": 422.0,
+    "live_rows": 97339,
+    "indexed": 95000,
+    "segments": 2,
+    "status": "green",
+    "mem_mb": 148.0
+  },
+  "recall_after_maintenance": 0.9532,
+  "restore": {
+    "maintenance": "optimizer (auto vacuum/merge)",
+    "maintenance_s": 0.0
+  }
+}
